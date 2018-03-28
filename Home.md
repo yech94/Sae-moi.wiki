@@ -1,5 +1,5 @@
 ---  
-# HouseKeeping Book [  ]
+# HouseKeeping Book Application
 ---  
 ---  
 ### **[[Motivation]]**
